@@ -1,0 +1,86 @@
+{
+    "timestamp": "2025-08-22T10:19:56.853824",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "bottle",
+            "confidence": 0.8,
+            "box": {
+                "x1": 446,
+                "y1": 3,
+                "x2": 806,
+                "y2": 783
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.55,
+            "box": {
+                "x1": 743,
+                "y1": 1,
+                "x2": 1359,
+                "y2": 301
+            }
+        },
+        {
+            "name": "mouse",
+            "confidence": 0.5,
+            "box": {
+                "x1": 1435,
+                "y1": 657,
+                "x2": 1811,
+                "y2": 948
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.42,
+            "box": {
+                "x1": 1069,
+                "y1": 191,
+                "x2": 1919,
+                "y2": 953
+            }
+        },
+        {
+            "name": "airplane",
+            "confidence": 0.4,
+            "box": {
+                "x1": 1066,
+                "y1": 191,
+                "x2": 1918,
+                "y2": 983
+            }
+        },
+        {
+            "name": "cup",
+            "confidence": 0.34,
+            "box": {
+                "x1": 401,
+                "y1": 122,
+                "x2": 508,
+                "y2": 316
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.3,
+            "box": {
+                "x1": 730,
+                "y1": 291,
+                "x2": 1068,
+                "y2": 566
+            }
+        },
+        {
+            "name": "dining table",
+            "confidence": 0.29,
+            "box": {
+                "x1": 17,
+                "y1": 0,
+                "x2": 1915,
+                "y2": 1065
+            }
+        }
+    ]
+}

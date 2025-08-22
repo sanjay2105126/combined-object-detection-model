@@ -1,0 +1,26 @@
+{
+    "timestamp": "2025-08-22T10:19:49.975826",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.85,
+            "box": {
+                "x1": 1503,
+                "y1": 2,
+                "x2": 1918,
+                "y2": 210
+            }
+        },
+        {
+            "name": "person",
+            "confidence": 0.83,
+            "box": {
+                "x1": 999,
+                "y1": 0,
+                "x2": 1462,
+                "y2": 284
+            }
+        }
+    ]
+}

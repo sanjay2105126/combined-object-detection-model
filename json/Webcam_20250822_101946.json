@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-08-22T10:19:46.371877",
+    "camera": "Webcam",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.77,
+            "box": {
+                "x1": 153,
+                "y1": 153,
+                "x2": 456,
+                "y2": 479
+            }
+        }
+    ]
+}

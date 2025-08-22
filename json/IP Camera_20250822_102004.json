@@ -1,0 +1,56 @@
+{
+    "timestamp": "2025-08-22T10:20:04.859606",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "bottle",
+            "confidence": 0.8,
+            "box": {
+                "x1": 713,
+                "y1": 3,
+                "x2": 942,
+                "y2": 519
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.43,
+            "box": {
+                "x1": 981,
+                "y1": 477,
+                "x2": 1919,
+                "y2": 1070
+            }
+        },
+        {
+            "name": "dining table",
+            "confidence": 0.38,
+            "box": {
+                "x1": 0,
+                "y1": 0,
+                "x2": 1920,
+                "y2": 1074
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.31,
+            "box": {
+                "x1": 949,
+                "y1": 0,
+                "x2": 1467,
+                "y2": 107
+            }
+        },
+        {
+            "name": "airplane",
+            "confidence": 0.26,
+            "box": {
+                "x1": 1204,
+                "y1": 46,
+                "x2": 1919,
+                "y2": 752
+            }
+        }
+    ]
+}

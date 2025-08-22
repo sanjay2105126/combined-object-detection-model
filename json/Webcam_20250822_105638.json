@@ -1,0 +1,46 @@
+{
+    "timestamp": "2025-08-22T10:56:38.259050",
+    "camera": "Webcam",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.6,
+            "box": {
+                "x1": 201,
+                "y1": 215,
+                "x2": 423,
+                "y2": 479
+            }
+        },
+        {
+            "name": "bottle",
+            "confidence": 0.55,
+            "box": {
+                "x1": 464,
+                "y1": 425,
+                "x2": 484,
+                "y2": 479
+            }
+        },
+        {
+            "name": "bottle",
+            "confidence": 0.26,
+            "box": {
+                "x1": 432,
+                "y1": 454,
+                "x2": 451,
+                "y2": 479
+            }
+        },
+        {
+            "name": "cell phone",
+            "confidence": 0.26,
+            "box": {
+                "x1": 152,
+                "y1": 443,
+                "x2": 201,
+                "y2": 479
+            }
+        }
+    ]
+}

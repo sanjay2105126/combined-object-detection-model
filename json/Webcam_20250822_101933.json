@@ -1,0 +1,36 @@
+{
+    "timestamp": "2025-08-22T10:19:33.867493",
+    "camera": "Webcam",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.6,
+            "box": {
+                "x1": 400,
+                "y1": 1,
+                "x2": 640,
+                "y2": 477
+            }
+        },
+        {
+            "name": "person",
+            "confidence": 0.59,
+            "box": {
+                "x1": 143,
+                "y1": 145,
+                "x2": 470,
+                "y2": 479
+            }
+        },
+        {
+            "name": "person",
+            "confidence": 0.43,
+            "box": {
+                "x1": 82,
+                "y1": 6,
+                "x2": 639,
+                "y2": 479
+            }
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "timestamp": "2025-08-22T10:19:51.980428",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "book",
+            "confidence": 0.72,
+            "box": {
+                "x1": 1152,
+                "y1": 370,
+                "x2": 1919,
+                "y2": 1073
+            }
+        },
+        {
+            "name": "mouse",
+            "confidence": 0.61,
+            "box": {
+                "x1": 1503,
+                "y1": 895,
+                "x2": 1825,
+                "y2": 1080
+            }
+        },
+        {
+            "name": "bottle",
+            "confidence": 0.57,
+            "box": {
+                "x1": 717,
+                "y1": 280,
+                "x2": 932,
+                "y2": 939
+            }
+        },
+        {
+            "name": "dining table",
+            "confidence": 0.41,
+            "box": {
+                "x1": 75,
+                "y1": 0,
+                "x2": 1917,
+                "y2": 1080
+            }
+        }
+    ]
+}

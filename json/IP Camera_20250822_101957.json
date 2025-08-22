@@ -1,0 +1,66 @@
+{
+    "timestamp": "2025-08-22T10:19:57.963993",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "bottle",
+            "confidence": 0.92,
+            "box": {
+                "x1": 554,
+                "y1": 5,
+                "x2": 855,
+                "y2": 766
+            }
+        },
+        {
+            "name": "mouse",
+            "confidence": 0.81,
+            "box": {
+                "x1": 1476,
+                "y1": 669,
+                "x2": 1843,
+                "y2": 950
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.57,
+            "box": {
+                "x1": 799,
+                "y1": 0,
+                "x2": 1395,
+                "y2": 307
+            }
+        },
+        {
+            "name": "dining table",
+            "confidence": 0.45,
+            "box": {
+                "x1": 34,
+                "y1": 0,
+                "x2": 1918,
+                "y2": 1059
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.37,
+            "box": {
+                "x1": 1113,
+                "y1": 214,
+                "x2": 1919,
+                "y2": 932
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.28,
+            "box": {
+                "x1": 813,
+                "y1": 293,
+                "x2": 1109,
+                "y2": 562
+            }
+        }
+    ]
+}

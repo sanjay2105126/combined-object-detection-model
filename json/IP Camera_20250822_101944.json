@@ -1,0 +1,46 @@
+{
+    "timestamp": "2025-08-22T10:19:44.911517",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.83,
+            "box": {
+                "x1": 1192,
+                "y1": 141,
+                "x2": 1582,
+                "y2": 495
+            }
+        },
+        {
+            "name": "person",
+            "confidence": 0.69,
+            "box": {
+                "x1": 727,
+                "y1": 187,
+                "x2": 1162,
+                "y2": 606
+            }
+        },
+        {
+            "name": "tv",
+            "confidence": 0.4,
+            "box": {
+                "x1": 1737,
+                "y1": 115,
+                "x2": 1919,
+                "y2": 664
+            }
+        },
+        {
+            "name": "laptop",
+            "confidence": 0.36,
+            "box": {
+                "x1": 75,
+                "y1": 386,
+                "x2": 1762,
+                "y2": 1061
+            }
+        }
+    ]
+}

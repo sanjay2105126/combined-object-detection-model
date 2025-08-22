@@ -1,0 +1,36 @@
+{
+    "timestamp": "2025-08-22T10:56:19.461076",
+    "camera": "Webcam",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.78,
+            "box": {
+                "x1": 83,
+                "y1": 218,
+                "x2": 385,
+                "y2": 479
+            }
+        },
+        {
+            "name": "bottle",
+            "confidence": 0.55,
+            "box": {
+                "x1": 464,
+                "y1": 427,
+                "x2": 483,
+                "y2": 479
+            }
+        },
+        {
+            "name": "bottle",
+            "confidence": 0.29,
+            "box": {
+                "x1": 431,
+                "y1": 454,
+                "x2": 450,
+                "y2": 479
+            }
+        }
+    ]
+}

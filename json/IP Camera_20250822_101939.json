@@ -1,0 +1,66 @@
+{
+    "timestamp": "2025-08-22T10:19:39.917834",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.88,
+            "box": {
+                "x1": 877,
+                "y1": 29,
+                "x2": 1214,
+                "y2": 329
+            }
+        },
+        {
+            "name": "person",
+            "confidence": 0.85,
+            "box": {
+                "x1": 333,
+                "y1": 1,
+                "x2": 832,
+                "y2": 314
+            }
+        },
+        {
+            "name": "laptop",
+            "confidence": 0.7,
+            "box": {
+                "x1": 1580,
+                "y1": 337,
+                "x2": 1919,
+                "y2": 918
+            }
+        },
+        {
+            "name": "laptop",
+            "confidence": 0.59,
+            "box": {
+                "x1": 0,
+                "y1": 284,
+                "x2": 1361,
+                "y2": 1064
+            }
+        },
+        {
+            "name": "chair",
+            "confidence": 0.4,
+            "box": {
+                "x1": 176,
+                "y1": 125,
+                "x2": 470,
+                "y2": 296
+            }
+        },
+        {
+            "name": "book",
+            "confidence": 0.26,
+            "box": {
+                "x1": 1298,
+                "y1": 579,
+                "x2": 1567,
+                "y2": 1077
+            }
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-08-22T10:19:36.918691",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "tv",
+            "confidence": 0.3,
+            "box": {
+                "x1": 30,
+                "y1": 0,
+                "x2": 1903,
+                "y2": 1022
+            }
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "timestamp": "2025-08-22T10:19:37.933105",
+    "camera": "Webcam",
+    "detections": [
+        {
+            "name": "person",
+            "confidence": 0.61,
+            "box": {
+                "x1": 401,
+                "y1": 3,
+                "x2": 639,
+                "y2": 478
+            }
+        },
+        {
+            "name": "person",
+            "confidence": 0.54,
+            "box": {
+                "x1": 145,
+                "y1": 142,
+                "x2": 471,
+                "y2": 479
+            }
+        },
+        {
+            "name": "sink",
+            "confidence": 0.5,
+            "box": {
+                "x1": 0,
+                "y1": 0,
+                "x2": 264,
+                "y2": 194
+            }
+        },
+        {
+            "name": "person",
+            "confidence": 0.36,
+            "box": {
+                "x1": 67,
+                "y1": 2,
+                "x2": 639,
+                "y2": 479
+            }
+        }
+    ]
+}

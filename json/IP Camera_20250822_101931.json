@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-08-22T10:19:31.851850",
+    "camera": "IP Camera",
+    "detections": [
+        {
+            "name": "laptop",
+            "confidence": 0.36,
+            "box": {
+                "x1": 17,
+                "y1": 428,
+                "x2": 1911,
+                "y2": 1063
+            }
+        }
+    ]
+}
